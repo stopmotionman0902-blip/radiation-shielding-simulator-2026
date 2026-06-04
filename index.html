@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>방사선 차폐율 시뮬레이터</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="title-box">
+        <h1>방사선 차폐율 시뮬레이터</h1>
+    </div>
+
+        <label>
+            초기 선량률 I0 (μSv/h)
+            <input id="initialDose" type="number" value="100">
+        </label>
+
+        <label>
+            차폐재 두께 t (cm)
+            <input id="thickness" type="number" value="1">
+        </label>
+
+        <label>
+            선감쇠계수 μ (cm⁻¹)
+            <input id="linearMu" type="number" value="0.5">
+        </label>
+
+        <p>
+            차폐 후 선량률:
+            <strong id="resultDose">계산 전</strong>
+            μSv/h
+        </p>
+
+        <p>
+            차폐율:
+            <strong id="shieldingOutput">계산 전</strong>
+            %
+            </p>
+
+        <p>
+            현재 두께:
+            <strong id="thicknessOutput">1</strong>
+            cm
+        </p>
+
+        <p>
+            현재 초기 선량률:
+            <strong id="doseOutput">100</strong>
+            μSv/h
+        </p>
+
+        <script src="script.js"></script>
+    </body>
+</html>
+

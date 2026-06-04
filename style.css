@@ -1,0 +1,81 @@
+@font-face {
+  font-family: "DungGeunMo";
+  src: url("DungGeunMo.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Galmuri11";
+  src: url("Galmuri11.woff2") format("woff2");
+}
+
+body {
+  margin: 0;
+  padding: 30px;
+  background-color: #eef3f7;
+  font-family: "DungGeunMo", monospace;
+  color: #1f2933;
+}
+
+h1 {
+  color: #12355b;
+}
+
+label {
+  display: block;
+  margin-bottom: 14px;
+  font-weight: bold;
+}
+
+input,
+select {
+  margin-top: 6px;
+  padding: 8px;
+  width: 220px;
+  border: 1px solid #b8c2cc;
+  border-radius: 6px;
+}
+
+p {
+  font-size: 18px;
+}
+
+#doseOutput {
+  color: #ff2f2f;
+  text-shadow:
+    0 0 4px rgba(255, 47, 47, 0.7),
+    0 0 10px rgba(255, 47, 47, 0.5),
+    0 0 18px rgba(255, 80, 80, 0.4);
+}
+
+#resultDose {
+  color: #2f80ff;
+  text-shadow:
+    0 0 4px rgba(47, 128, 255, 0.7),
+    0 0 10px rgba(47, 128, 255, 0.5),
+    0 0 18px rgba(80, 160, 255, 0.4);
+}
+
+#doseOutput,
+#resultDose {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.title-box {
+  background-color: #ffffff;
+  border: 2px solid #12355b;
+  border-radius: 10px;
+  padding: 18px 24px;
+  margin-bottom: 24px;
+  width: fit-content;
+
+  box-shadow:
+    0 0 8px rgba(47, 128, 255, 0.35),
+    6px 6px 0 rgba(18, 53, 91, 0.25);
+}
+
+.title-box h1 {
+  margin: 0;
+  color: #12355b;
+  font-family: "Galmuri11", monospace;
+}
